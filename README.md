@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Karthikeya 👋
 
-<!--
-**karthikeya-chichadi/karthikeya-chichadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE (AI & ML) Student  
+💻 Python, Java & Computer Vision Enthusiast  
+🌱 Learning AI, Machine Learning, and Software Development  
+🚀 Interested in Problem Solving and Emerging Technologies
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Java
+- C
+- HTML/CSS
+- Git & GitHub
+- OpenCV
+- MediaPipe
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Concepts
+- OOP
+- DBMS
+- Basic DSA
+
+## Projects
+### AI-Based Push-Up Counter using OpenCV & MediaPipe
+- Real-time push-up counter using computer vision
+- Pose estimation and body landmark detection
+- Built using Python, OpenCV, and MediaPipe
+
+## Certifications
+- NPTEL Cloud Computing – IIT Kharagpur
+- Deloitte Technology Job Simulation Forage
+- Infosys Generative AI Certification
+- Java Internship – 1Stop
+- Web Development Internship – InternPe
